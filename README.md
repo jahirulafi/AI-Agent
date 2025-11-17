@@ -3,9 +3,9 @@
 
 ---
 ### Introduction:
-# This project is a fully functional Desktop AI Agent built using Python.
-# It uses Google Gemini AI, Voice Recognition, and a clean Tkinter GUI.
-# Anyone can download it, install dependencies, and run it easily.
+1.This project is a fully functional Desktop AI Agent built using Python.
+2.It uses Google Gemini AI, Voice Recognition, and a clean Tkinter GUI.
+3.Anyone can download it, install dependencies, and run it easily.
 
 
 ## 📘 Overview  
@@ -96,11 +96,8 @@ python main.py
 
 ---
 
-## 🖼️ Output Screenshot Placeholder  
-Add your output screenshot below this line:
+## 🖼️ Output Screenshots
 
---------------------------------------------
-( Add Screenshot Here )
 
 <img width="160" height="496" alt="Screenshot 2025-11-17 185848" src="https://github.com/user-attachments/assets/7722e78c-ec6b-4b3d-9ec9-b42158f90e74" />
 <img width="958" height="238" alt="Screenshot 2025-11-17 185713" src="https://github.com/user-attachments/assets/a4415314-43ec-4e67-80ce-5acd4d413589" />
